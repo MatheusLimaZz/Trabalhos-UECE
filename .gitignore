@@ -1,0 +1,14 @@
+ppc_fumantes/caso1_deadlock
+ppc_fumantes/caso2_tres_fumantes
+ppc_fumantes/caso3_doze_fumantes
+so_memoria_compartilhada/shm_chat
+so_monitor_backup/monitor_backup
+redes_jogo_remoto/servidor
+redes_jogo_remoto/cliente
+*.o
+*.exe
+*.out
+*.log
+__pycache__/
+*.pyc
+.vscode/
